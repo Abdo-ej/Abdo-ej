@@ -11,6 +11,10 @@ I’m building hands-on cybersecurity skills through labs in network traffic ana
 | [Network Service Enumeration and FTP Security Lab](https://github.com/Abdo-ej/nmap-exploitation-lab) | Used Nmap to identify exposed services and documented the security impact of a vulnerable FTP service in a controlled lab. |
 | [Malware Detection & Log Analysis Lab](https://github.com/Abdo-ej/malware-detection-log-analysis) | Analyzed Windows logs using Sysmon and Event Viewer. |
 
+## Course Certificate
+
+[Cybersecurity Essentials](https://github.com/Abdo-ej/Certifications/blob/main/Certificat.png) — Cisco Networking Academy, October 2023.
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/ejjilani-abderrahmane-bab324322)
